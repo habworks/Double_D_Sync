@@ -1,0 +1,10 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../Double_D_Sync.srcs/sources_1/new/Double_D_Synchronizer.v" \
+"../../../../Double_D_Sync.srcs/sim_1/new/TB_Double_D_Synchronizer.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
